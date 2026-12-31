@@ -1,0 +1,6 @@
+{
+  "name": "Car Racing Champion",
+  "description": "An interactive 2D top-down car racing game with single-player guest mode, bot competition, local two-player keyboard controls (WASD vs Arrows), and a secure user login, registration, and persistent leaderboard system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
